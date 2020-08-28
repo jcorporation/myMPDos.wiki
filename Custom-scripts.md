@@ -1,3 +1,5 @@
+This scripts are installed by the mympdos-base package. Path for this files is /usr/bin.
+
 | *Script* | *Description* |
 | -------- | ------------- |
 | audiohat.sh | Configures an audio hat overlay |
