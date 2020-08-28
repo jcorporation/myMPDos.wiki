@@ -1,0 +1,9 @@
+| *Script* | *Description* |
+| -------- | ------------- |
+| audiohat.sh | Configures an audio hat overlay |
+| automount.sh | Automount script, executed by mdev |
+| configmpd.sh | MPD configuration script, executed by mdev |
+| rwdata.sh | Toggle read/write state of /media/mmcblk0p2 |
+| save.sh | Save settings (alsactl store, lbu_commit) |
+| savereboot.sh | Save settings and reboot |
+| saveshutdown.sh | Save settings and poweroff |
