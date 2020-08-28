@@ -1,6 +1,7 @@
 | *Mountpoint* | *Description* |
 | ------------ | ----------- |
 | / | tmpfs |
+| /etc/mympdos/ | myMPDos configuration files |
 | /boot | Link to /media/mmcblk0p1 |
 | /data | Link to /media/mmcblk0p2 |
 | /media/mmcblk0p1 | Boot partition (FAT32) on sd-card |
