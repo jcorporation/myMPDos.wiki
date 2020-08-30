@@ -5,6 +5,7 @@ This scripts are installed by the mympdos-base package. Path for this files is /
 | audiohat.sh | Configures an audio hat overlay |
 | automount.sh | Automount script, executed by mdev |
 | configmpd.sh | MPD configuration script, executed by mdev |
+| mympdos-update.sh | Update script |
 | rwdata.sh | Toggle read/write state of /media/mmcblk0p2 |
 | save.sh | Save settings (alsactl store, lbu_commit) |
 | savereboot.sh | Save settings and reboot |
