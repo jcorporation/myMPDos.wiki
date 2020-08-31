@@ -1,4 +1,4 @@
-Welcome to the myMPDos wiki!
+# Welcome to the myMPDos wiki!
 
 * [[Bootstrap]]
 * [[Filesystem layout]]
