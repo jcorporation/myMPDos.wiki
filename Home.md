@@ -4,3 +4,6 @@
 * [[Filesystem layout]]
 * [[Custom scripts]]
 * [[Packages]]
+
+## Further topics
+* [[Power on/off with GPIO]]
