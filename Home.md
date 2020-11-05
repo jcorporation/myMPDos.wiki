@@ -6,4 +6,4 @@
 * [[Packages]]
 
 ## Further topics
-* [[Power on/off with GPIO]]
+* [[Power on and off with GPIO]]
