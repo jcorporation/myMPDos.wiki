@@ -9,4 +9,6 @@ myMPDos has an extra repository for custom packages.
 | mympdos-mpd-stable | Latest stable mpd |
 | mympdos-mpd-master | MPD from master branch |
 | mympd | Latest stable myMPD |
+| mygpiod | Latest stable myGPIOd |
+
 
