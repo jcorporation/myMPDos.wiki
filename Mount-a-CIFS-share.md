@@ -1,0 +1,6 @@
+1. Enable the netmount service: `rc-update netmount default`
+2. Add a mount point: `rwdata.sh; mkdir /media/mmcblk0p2/library/nas; rwdata.sh`
+3. Install packages: `apk add cifs-utils`
+4. Add mount point to `/etc/fstab`: `echo "//nas/music /media/mmcblk0p2/library/nas cifs guest,gid=audio 0 0" >> /etc/fstab`
+5. Mount it: `mount -a`
+
