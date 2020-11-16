@@ -7,3 +7,4 @@
 
 ## Further topics
 * [[Power on and off with GPIO]]
+* [[Mount a CIFS share]]
