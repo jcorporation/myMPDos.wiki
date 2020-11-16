@@ -3,4 +3,6 @@
 3. Install packages: `apk add cifs-utils`
 4. Add mount point to `/etc/fstab`: `echo "//nas/music /media/mmcblk0p2/library/nas cifs guest,gid=audio 0 0" >> /etc/fstab`
 5. Mount it: `mount -a`
+6. Save changes for next reboot: `save.sh`
+
 
