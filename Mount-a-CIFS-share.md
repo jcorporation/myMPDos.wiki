@@ -5,4 +5,9 @@
 5. Mount it: `mount -a`
 6. Save changes for next reboot: `save.sh`
 
+## Hint
+
+If the share is not mounted at boot time, you can try to enable the `net-online` service: `rc-update add net-online boot` and edit `/etc/conf.d/net-online` configuration file.
+
+
 
