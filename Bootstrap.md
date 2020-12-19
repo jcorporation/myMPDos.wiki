@@ -1,4 +1,21 @@
-## Boot partition
+Copy Copy bootstrap-simple.txt or bootstrap-advanced.txt to bootstrap.txt and change the options to your needs.
+```
+#
+#Simple bootstrap configuration file for myMPDos
+#
+ROOT_PASSWORD="your_secure_password"
+TIMEZONE="UTC"
+
+#If WLAN is not set to true eth0 is configured
+WLAN_ENABLE="true"
+WLAN_SSID="ssid of your wlan"
+WLAN_PSK="psk of the ssid"
+
+AUDIOHAT="allo-digione"
+```
+
+## References
+
 | *File* | *Description* |
 | ------ | ------------- |
 | usercfg.txt | Custom raspberry configuration, edit this and not config.txt. The bootstrap script creates a default usercfg.txt if you don't create it. |
