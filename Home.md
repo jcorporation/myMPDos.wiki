@@ -1,6 +1,7 @@
 # Welcome to the myMPDos wiki!
 
 * [[Bootstrap]]
+* [[After first start]]
 * [[Update]]
 * [[Filesystem layout]]
 * [[Custom scripts]]
