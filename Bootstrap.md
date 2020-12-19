@@ -1,3 +1,10 @@
+## First steps
+
+1. Download the latest image from the releases page: https://github.com/jcorporation/myMPDos/releases
+2. Transfer it to the sd-card.
+
+## Customize the bootstrap file
+
 Copy Copy bootstrap-simple.txt or bootstrap-advanced.txt to bootstrap.txt and change the options to your needs.
 ```
 #
