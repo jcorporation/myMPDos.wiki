@@ -5,7 +5,7 @@
 
 ## Customize the bootstrap file
 
-Copy the bootstrap-simple.txt or bootstrap-advanced.txt to bootstrap.txt and change the options to your needs.
+Copy the [bootstrap-simple.txt](https://github.com/jcorporation/myMPDos/blob/master/mympdos/bootstrap-simple.txt) or [bootstrap-advanced.txt](https://github.com/jcorporation/myMPDos/blob/master/mympdos/bootstrap-advanced.txt) to bootstrap.txt and change the options to your needs.
 ```
 #
 #Simple bootstrap configuration file for myMPDos
