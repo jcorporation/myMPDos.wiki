@@ -3,6 +3,7 @@
 * [[Bootstrap]]
 * [[After first start]]
 * [[Add music to the library]]
+* [[General]]
 * [[Update]]
 
 ## References
