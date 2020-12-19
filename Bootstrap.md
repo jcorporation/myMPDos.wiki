@@ -1,11 +1,11 @@
 ## First steps
 
 1. Download the latest image from the releases page: https://github.com/jcorporation/myMPDos/releases
-2. Transfer it to the sd-card.
+2. Transfer it to the sd-card. You can use e. g. [balenaEtcher](https://www.balena.io/etcher/) for this task
 
 ## Customize the bootstrap file
 
-Copy Copy bootstrap-simple.txt or bootstrap-advanced.txt to bootstrap.txt and change the options to your needs.
+Copy the bootstrap-simple.txt or bootstrap-advanced.txt to bootstrap.txt and change the options to your needs.
 ```
 #
 #Simple bootstrap configuration file for myMPDos
