@@ -2,7 +2,10 @@
 
 * [[Bootstrap]]
 * [[After first start]]
+* [[Add music to the library]]
 * [[Update]]
+
+## References
 * [[Filesystem layout]]
 * [[Custom scripts]]
 * [[Packages]]
