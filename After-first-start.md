@@ -7,8 +7,7 @@ You need the ip-address of your raspberry pi:
 ## SSH access
 
 - User: root
-
-The password is empty, you should set a password with the command `passwd`.
+- Password: set via the bootstrap file
 
 ## Webinterface
 
