@@ -10,3 +10,4 @@ This scripts are installed by the mympdos-base package. Path for this files is /
 | save.sh | Save settings (alsactl store, lbu_commit) |
 | savereboot.sh | Save settings and reboot |
 | saveshutdown.sh | Save settings and poweroff |
+| status.sh | Shows status informations from your raspberry |
