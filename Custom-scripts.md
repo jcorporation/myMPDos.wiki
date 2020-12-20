@@ -7,7 +7,7 @@ This scripts are installed by the mympdos-base package. Path for this files is /
 | configmpd.sh | MPD configuration script, executed by mdev |
 | mympdos-update.sh | Update script |
 | rwdata.sh | Toggle read/write state of /media/mmcblk0p2 |
-| save.sh | Save settings (alsactl store, lbu_commit) |
+| save.sh | Saves all changes |
 | savereboot.sh | Save settings and reboot |
 | saveshutdown.sh | Save settings and poweroff |
 | status.sh | Shows status informations from your raspberry |
