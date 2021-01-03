@@ -12,7 +12,7 @@ myMPDos has no configuration dialogs or web ui for initial and further configura
 
 ## Advanced topics
 * [[Power on and off with GPIO]]
-* [[Mount a CIFS share]]
+* [[Mount a CIFS or NFS share]]
 * [[Building the image ]]
 
 ## References
