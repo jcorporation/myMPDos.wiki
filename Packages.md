@@ -17,4 +17,4 @@ myMPDos has an extra repository for custom packages.
 | *Package* | *Description* |
 | --------- | ------------- |
 | mympdos-mpd-master | MPD from master branch: https://github.com/MusicPlayerDaemon/MPD |
-| mympdos-snapcast | Latest stable Snapcast server and client: https://github.com/badaix/snapcast |
+| mympdos-snapcast | Latest stable snapcast server and client: https://github.com/badaix/snapcast |
