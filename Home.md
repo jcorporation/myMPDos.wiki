@@ -14,6 +14,7 @@ myMPDos has no configuration dialogs or web ui for initial and further configura
 * [[Power on and off with GPIO]]
 * [[Mount a CIFS or NFS share]]
 * [[Building the image ]]
+* [[Bluetooth]]
 
 ## References
 * [[Filesystem layout]]
