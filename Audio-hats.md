@@ -1,4 +1,4 @@
-You can define the audio hat in the bootstrap file or configuring afterwards with `audiohat.sh` and rebooting.
+You can define the audio hat in the bootstrap file or configure it afterwards with `audiohat.sh` and rebooting.
 
 myMPDos supports following audio hats.
 
