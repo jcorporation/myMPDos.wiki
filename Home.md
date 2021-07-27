@@ -20,3 +20,4 @@ myMPDos has no configuration dialogs or web ui for initial and further configura
 * [[Filesystem layout]]
 * [[Custom scripts]]
 * [[Packages]]
+* [[Audiohats]]
