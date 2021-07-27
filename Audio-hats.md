@@ -30,4 +30,4 @@ myMPDos supports following audio hats.
 - rpi-dac
 - rpi-proto
 
-The list is generated from https://raw.githubusercontent.com/raspberrypi/firmware/master/boot/overlays/README.
+The list is generated from https://raw.githubusercontent.com/raspberrypi/firmware/master/boot/overlays/README and not tested.
