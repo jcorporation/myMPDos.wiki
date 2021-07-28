@@ -23,7 +23,7 @@ If the interface is discovered after the attach, you can make attaching persiste
 
 After that the ad2dp profile must be enabled.
 ```
-echo 'start_stop_daemon_args="--profile=a2dp-source"' >> /etc/init.d/bluealsa
+echo 'command_args="--profile=a2dp-source"' >> /etc/init.d/bluealsa
 ```
 Enable the servcies at startup, save and reboot again.
 ```
