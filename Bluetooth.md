@@ -2,16 +2,23 @@ Using bluetooth speakers with myMPDos.
 
 ## Enabling bluetooth
 
+This step is only needed for the internal bluetooth chip.
+
 If bluetooth is disabled, enable it.
 ```
 mount -oremount,rw /boot
 sed -i 's/dtoverlay=disable-bt/#dtoverlay=disable-bt/' /boot/usercfg.txt
 mount -oremount,ro /boot
-apk add bluez bluez-alsa
 savereboot.sh
 ```
 
-## Configure bluetooth
+## Install packages
+```
+apk add bluez bluez-alsa
+```
+
+## Configure internal bluetooth
+
 The Bluetooth controller is not automatically discovered on the UART. Test attaching it and check that the controller is found 
 ```
 btattach -B /dev/ttyAMA0 -P bcm -S 115200 -N &
@@ -24,10 +31,13 @@ If the interface is discovered after the attach, you can make attaching persiste
 sed -i 's/^#ttyAMA0/ttyAMA0/' /etc/mdev.conf
 ```
 
+## Enable a2dp
 After that the ad2dp profile must be enabled.
 ```
 echo 'command_args="--profile=a2dp-source"' >> /etc/init.d/bluealsa
 ```
+
+## Reboot
 Enable the services at startup, save and reboot again.
 ```
 rc-update add bluetooth
