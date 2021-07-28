@@ -20,6 +20,9 @@ btattach -B /dev/ttyAMA0 -P bcm -S 115200 -N &
 After that `bluetoothctl list` should list your bluetooth controller.
 
 If the interface is discovered after the attach, you can make attaching persistent by uncommenting the line next to "rpi bluetooth" in `/etc/mdev.conf`.
+```
+sed -i 's/^#ttyAMA0/ttyAMA0/' /etc/mdev.conf
+```
 
 After that the ad2dp profile must be enabled.
 ```
