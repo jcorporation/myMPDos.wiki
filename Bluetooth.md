@@ -25,7 +25,7 @@ After that the ad2dp profile must be enabled.
 ```
 echo 'command_args="--profile=a2dp-source"' >> /etc/init.d/bluealsa
 ```
-Enable the servcies at startup, save and reboot again.
+Enable the services at startup, save and reboot again.
 ```
 rc-update add bluetooth
 rc-update add bluealsa
@@ -46,6 +46,12 @@ bluetoothctl pair <address>
 bluetoothctl trust <address>
 bluetoothctl connect <address>
 ```
+4. Save the bluetooth state
+```
+lbu include /var/lib/bluetooth
+lbu commit
+```
+
 ## Configure MPD
 
 Add following to `/etc/mpd.custom.conf`
