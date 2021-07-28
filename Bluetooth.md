@@ -12,8 +12,25 @@ savereboot.sh
 ```
 
 ## Configure bluetooth
-Follow the steps described in the [Alpine wiki](https://wiki.alpinelinux.org/wiki/Raspberry_Pi_3_-_Setting_Up_Bluetooth)
+The Bluetooth controller is not automatically discovered on the UART. Test attaching it and check that the controller is found 
+```
+btattach -B /dev/ttyAMA0 -P bcm -S 115200 -N &
+/etc/init.d/bluetooth start
+```
+After that `bluetoothctl list` should list your bluetooth controller.
 
+If the interface is discovered after the attach, you can make attaching persistent by uncommenting the line next to "rpi bluetooth" in `/etc/mdev.conf`.
+
+After that the ad2dp profile must be enabled.
+```
+echo 'start_stop_daemon_args="--profile=a2dp-source"' >> /etc/init.d/bluealsa
+```
+Enable the servcies at startup, save and reboot again.
+```
+rc-update add bluetooth
+rc-update add bluealsa
+savereboot.sh
+```
 ## Connect the bluetooth speakers
 1. Discover the speaker
 ```
@@ -43,3 +60,6 @@ audio_output {
 }
 ```
 Restart MPD: `service mpd restart`
+
+***
+Reference: https://wiki.alpinelinux.org/wiki/Raspberry_Pi_3_-_Setting_Up_Bluetooth
