@@ -30,13 +30,6 @@ If the interface is discovered after the attach, you can make attaching persiste
 ```
 sed -i 's/^#ttyAMA0/ttyAMA0/' /etc/mdev.conf
 ```
-
-## Enable a2dp
-After that the ad2dp profile must be enabled.
-```
-echo 'command_args="--profile=a2dp-source"' >> /etc/init.d/bluealsa
-```
-
 ## Reboot
 Enable the services at startup, save and reboot again.
 ```
