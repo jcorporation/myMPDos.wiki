@@ -1,1 +1,1 @@
-myMPDos: (c) 2018-2021 Juergen Mang <mail@jcgames.de>
+myMPDos: (c) 2018-2022 Juergen Mang <mail@jcgames.de>
