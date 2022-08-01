@@ -4,20 +4,23 @@ myMPDos has no configuration dialogs or web ui for initial and further configura
 
 ## User manual
 
-* [[Bootstrap]]
-* [[After first start]]
-* [[Add music to the library]]
-* [[General]]
-* [[Update]]
+- [[Bootstrap]]
+- [[After first start]]
+- [[Add music to the library]]
+- [[General]]
+- [[Update]]
 
 ## Advanced topics
-* [[Power on and off with GPIO]]
-* [[Mount a CIFS or NFS share]]
-* [[Bluetooth]]
-* [[Building the image ]]
+
+- [[Bluetooth]]
+- [[Building the image]]
+- [[Mount a CIFS or NFS share]]
+- [[Power on and off with GPIO]]
 
 ## References
-* [[Filesystem layout]]
-* [[Custom scripts]]
-* [[Packages]]
-* [[Audio hats]]
+
+- [[Audio hats]]
+- [[Filesystem layout]]
+- [[Custom scripts]]
+- [[Compatible devices]] 
+- [[Packages]]
