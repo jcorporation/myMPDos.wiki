@@ -1,3 +1,0 @@
-You should keep myMPDos uptodate as all other software.
-
-Simply run `mympdos-update.sh` to update your system. This scripts updates the base alpine linux system and all custom myMPDos packages. There is no need to reflash your sd-card with an updated image.
